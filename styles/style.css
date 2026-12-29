@@ -1,0 +1,170 @@
+/* Reinicio básico y tipografía legible */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #F8FAFC;
+    color: #0F172A;
+    line-height: 1.6;
+}
+
+.contenedor {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Encabezado (Ley de Jakob & Hick) */
+.encabezado {
+    background-color: #1E3A8A;
+    padding: 18px 0;
+    position: sticky;
+    top: 0;
+}
+
+.nav-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #FFFFFF;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #F97316;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    gap: 28px;
+}
+
+.menu a {
+    color: #E2E8F0;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.menu a:hover {
+    color: #FFFFFF;
+}
+
+/* Sección Hero (Jerarquía Visual) */
+.hero {
+    padding: 70px 0;
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+.hero-grid {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-texto {
+    flex: 1;
+}
+
+.hero-texto h1 {
+    font-size: 2.8rem;
+    line-height: 1.2;
+    color: #0F172A;
+    margin-bottom: 18px;
+}
+
+.hero-texto p {
+    font-size: 1.1rem;
+    color: #475569;
+    margin-bottom: 30px;
+}
+
+/* Botón Principal (Ley de Fitts) */
+.btn-principal {
+    display: inline-block;
+    background-color: #F97316;
+    color: #FFFFFF;
+    font-size: 1.1rem;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 16px 34px;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+}
+
+.btn-principal:hover {
+    background-color: #EA580C;
+}
+
+.hero-imagen {
+    flex: 1;
+}
+
+.hero-imagen img {
+    width: 100%;
+    border-radius: 12px;
+    display: block;
+}
+
+/* Sección Cards (Ley de Miller) */
+.seccion-tecnicas {
+    padding: 60px 0;
+}
+
+.titulo-seccion {
+    text-align: center;
+    font-size: 1.9rem;
+    margin-bottom: 40px;
+    color: #1E3A8A;
+}
+
+.grid-cards {
+    display: flex;
+    gap: 24px;
+}
+
+.card {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    padding: 24px;
+    flex: 1;
+}
+
+.card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 16px;
+}
+
+.card h3 {
+    font-size: 1.25rem;
+    margin-bottom: 10px;
+    color: #0F172A;
+}
+
+.card p {
+    color: #475569;
+    font-size: 0.95rem;
+}
+
+/* Footer */
+.pie-pagina {
+    background-color: #0F172A;
+    color: #94A3B8;
+    text-align: center;
+    padding: 25px 0;
+    margin-top: 40px;
+}
