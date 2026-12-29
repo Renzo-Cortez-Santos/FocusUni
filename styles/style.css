@@ -168,3 +168,54 @@ body {
     padding: 25px 0;
     margin-top: 40px;
 }
+
+/* =========================================
+   DISEÑO RESPONSIVE (Tablets y Celulares)
+   ========================================= */
+
+@media (max-width: 768px) {
+    /* 1. Encabezado: apila el logo y el menú */
+    .nav-flex {
+        flex-direction: column;
+        gap: 14px;
+    }
+
+    .menu ul {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    /* 2. Hero: apila el texto y la imagen en vertical */
+    .hero {
+        padding: 45px 0;
+    }
+
+    .hero-grid {
+        flex-direction: column;
+        text-align: center;
+        gap: 28px;
+    }
+
+    .hero-texto h1 {
+        font-size: 2rem;
+    }
+
+    .btn-principal {
+        width: 100%; /* Hace el botón más cómodo de tocar en móvil (Ley de Fitts) */
+        text-align: center;
+    }
+
+    /* 3. Cards: apila las 3 tarjetas una debajo de otra */
+    .seccion-tecnicas {
+        padding: 40px 0;
+    }
+
+    .titulo-seccion {
+        font-size: 1.6rem;
+    }
+
+    .grid-cards {
+        flex-direction: column;
+    }
+}
